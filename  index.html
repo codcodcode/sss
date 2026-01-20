@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rəna Bəxtiyarova | Riyaziyyat Müəlliməsi</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="fixed top-0 w-full z-50 backdrop-blur-md border-b border-[var(--primary)] py-4 px-6 flex justify-between items-center bg-opacity-80 bg-[var(--bg-color)]">
+        <div class="text-xl font-bold flex items-center gap-2">
+            <i data-lucide="calculator" class="w-8 h-8"></i>
+            <span>R. Bəxtiyarova</span>
+        </div>
+        
+        <div class="hidden md:flex gap-6 items-center">
+            <a href="#home" class="nav-link flex items-center gap-1" data-i18n="nav_home">Ana Səhifə</a>
+            <a href="#about" class="nav-link flex items-center gap-1" data-i18n="nav_about">Haqqımda</a>
+            <a href="#services" class="nav-link flex items-center gap-1" data-i18n="nav_services">Xidmətlər</a>
+            <a href="#quiz" class="nav-link flex items-center gap-1" data-i18n="nav_quiz">Özünü Sına</a>
+            <a href="#contact" class="nav-link flex items-center gap-1" data-i18n="nav_contact">Əlaqə</a>
+        </div>
+
+        <div class="flex items-center gap-3">
+            <button class="lang-toggle btn-animate font-bold text-xs p-2 w-10 h-10" onclick="toggleLanguage()" id="lang-btn">RU</button>
+            <div class="theme-toggle btn-animate w-10 h-10" onclick="toggleTheme()">
+                <i data-lucide="sun" id="theme-icon" class="w-5 h-5"></i>
+            </div>
+            <button class="md:hidden"><i data-lucide="menu"></i></button>
+        </div>
+    </nav>
+
+    <header id="home" class="min-h-screen pt-32 px-6 flex flex-col md:flex-row items-center justify-center gap-12 max-w-7xl mx-auto">
+        <div class="flex-1 space-y-6 text-center md:text-left">
+            <div class="typewriter-container">
+                <h1 class="text-4xl md:text-6xl font-bold typewriter">Rəna Bəxtiyarova</h1>
+            </div>
+            <h2 class="text-2xl md:text-3xl opacity-90" data-i18n="hero_subtitle">Peşəkar Riyaziyyat Müəlliməsi</h2>
+            <p class="text-lg opacity-80 leading-relaxed max-w-xl" data-i18n="hero_desc">
+                Riyaziyyatı sevmək və onu anlamaq uğurun ilk pilləsidir. Neçə illərdir artıq abituriyentləri və məktəbliləri ən yüksək nəticələrə hazırlayıram.
+            </p>
+            <div class="flex flex-wrap gap-4 justify-center md:justify-start">
+                <a href="https://wa.me/994703140804" target="_blank" class="btn-animate bg-[var(--primary)] text-[var(--bg-color)] px-8 py-3 rounded-full font-bold flex items-center gap-2">
+                    <i data-lucide="message-circle"></i> <span data-i18n="btn_consult">Məsləhət Al</span>
+                </a>
+                <a href="#quiz" class="btn-animate border-2 border-[var(--primary)] px-8 py-3 rounded-full font-bold" data-i18n="btn_quiz">Testi Başla</a>
+            </div>
+        </div>
+        <div class="flex-1">
+            <div class="photo-frame w-72 h-96 md:w-96 md:h-[500px] mx-auto shadow-2xl flex items-center justify-center">
+                <img src="teacher.jpg" alt="Rəna Bəxtiyarova" class="w-full h-full object-cover" onerror="this.src='https://via.placeholder.com/400x500?text=Rəna+Bəxtiyarova'">
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="py-24 px-6 reveal bg-[var(--secondary-bg)]">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+            <div class="order-2 md:order-1">
+                <div class="photo-frame w-64 h-64 md:w-80 md:h-80 mx-auto">
+                    <img src="about.jpg" alt="About Rəna" class="w-full h-full object-cover" onerror="this.src='https://via.placeholder.com/300x300?text=Haqqımda'">
+                </div>
+            </div>
+            <div class="space-y-6 order-1 md:order-2">
+                <h2 class="text-4xl font-bold flex items-center gap-3">
+                    <i data-lucide="user-check"></i> <span data-i18n="nav_about">Haqqımda</span>
+                </h2>
+                <div class="space-y-4 text-lg">
+                    <p data-i18n="about_p1">Mən, Rəna Bəxtiyarova, uzun illərdir ki, riyaziyyat elminin sirlərini gənc nəslə aşılayıram. Təhsilim və pedaqoji fəaliyyətim boyunca yüzlərlə şagirdin ali məktəblərə qəbul olmasına vəsilə olmuşam.</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-5 h-5"></i> <span data-i18n="about_l1">Ali pedaqoji təhsil və daim yenilənən metodika</span></li>
+                        <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-5 h-5"></i> <span data-i18n="about_l2">Azərbaycan və Rus bölmələri üçün fərdi yanaşma</span></li>
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 px-6 reveal">
+        <div class="max-w-7xl mx-auto text-center mb-16">
+            <h2 class="text-4xl font-bold mb-4" data-i18n="nav_services">Xidmətlərim</h2>
+            <p class="text-xl opacity-80" data-i18n="services_subtitle">Hər səviyyəyə uyğun peşəkar hazırlıq</p>
+        </div>
+        
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8">
+            <div class="service-card p-8 text-center space-y-4">
+                <div class="w-16 h-16 bg-[var(--primary)] text-[var(--bg-color)] rounded-full flex items-center justify-center mx-auto">
+                    <i data-lucide="trending-up" class="w-8 h-8"></i>
+                </div>
+                <h3 class="text-2xl font-bold" data-i18n="ser_1">Təkmilləşdirmə</h3>
+                <p data-i18n="ser_1_desc">Məktəb proqramının dərindən mənimsənilməsi və zəif nöqtələrin aradan qaldırılması.</p>
+            </div>
+            
+            <div class="service-card p-8 text-center space-y-4">
+                <div class="w-16 h-16 bg-[var(--primary)] text-[var(--bg-color)] rounded-full flex items-center justify-center mx-auto">
+                    <i data-lucide="file-check" class="w-8 h-8"></i>
+                </div>
+                <h3 class="text-2xl font-bold" data-i18n="ser_2">Buraxılış İmtahanı</h3>
+                <p data-i18n="ser_2_desc">9-cu və 11-ci siniflər üçün buraxılış imtahanlarına xüsusi proqramla hazırlıq.</p>
+            </div>
+
+            <div class="service-card p-8 text-center space-y-4">
+                <div class="w-16 h-16 bg-[var(--primary)] text-[var(--bg-color)] rounded-full flex items-center justify-center mx-auto">
+                    <i data-lucide="award" class="w-8 h-8"></i>
+                </div>
+                <h3 class="text-2xl font-bold" data-i18n="ser_3">Abituriyent Hazırlığı</h3>
+                <p data-i18n="ser_3_desc">Ali məktəblərə qəbul imtahanlarına (bütün qruplar üzrə) peşəkar hazırlıq kursu.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="quiz" class="py-24 px-6 reveal bg-[var(--bg-color)]">
+        <div class="max-w-7xl mx-auto text-center mb-12">
+            <h2 class="text-4xl font-bold mb-4" data-i18n="nav_quiz">Özünü Sına</h2>
+            <p class="text-xl opacity-80" data-i18n="quiz_subtitle">Bilgilərini 5 sualda yoxla!</p>
+        </div>
+        
+        <div id="quiz-box" class="quiz-container shadow-xl">
+            <div id="question-area">
+                <h3 id="q-text" class="text-2xl font-semibold mb-6"></h3>
+                <div id="options-area" class="space-y-3"></div>
+            </div>
+            <div id="result-area" class="hidden text-center space-y-6">
+                <h3 class="text-3xl font-bold" data-i18n="quiz_result">Nəticəniz:</h3>
+                <p id="score-display" class="text-5xl font-bold text-[var(--primary)]"></p>
+                <p class="text-lg" data-i18n="quiz_call">Mükəmməl nəticə üçün dərslərimizə qoşulun!</p>
+                <a href="https://wa.me/994703140804" class="btn-animate bg-[#25D366] text-white px-8 py-3 rounded-full font-bold flex items-center justify-center gap-2 mx-auto w-fit">
+                    <i data-lucide="message-square"></i> <span data-i18n="btn_whatsapp">WhatsApp-da Yaz</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 px-6 reveal bg-[var(--secondary-bg)]">
+        <div class="max-w-3xl mx-auto text-center space-y-8">
+            <h2 class="text-4xl font-bold" data-i18n="nav_contact">Əlaqə və Qeydiyyat</h2>
+            <p class="text-xl" data-i18n="contact_desc">Dərslərə yazılmaq və ya əlavə suallarınız üçün birbaşa əlaqə saxlaya bilərsiniz.</p>
+            
+            <div class="flex flex-col items-center gap-6">
+                <div class="flex items-center gap-4 text-2xl font-bold">
+                    <i data-lucide="phone-call" class="w-8 h-8"></i>
+                    <span>+994 70 314 08 04</span>
+                </div>
+                <a href="https://wa.me/994703140804" target="_blank" class="btn-animate bg-[#25D366] text-white px-10 py-4 rounded-full font-bold text-xl flex items-center gap-3 shadow-xl">
+                    <i data-lucide="message-square"></i> <span data-i18n="btn_whatsapp">WhatsApp-da Yaz</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div id="overlay" class="overlay"></div>
+    <div id="consult-popup">
+        <button onclick="closePopup()" class="absolute top-4 right-4 text-[var(--primary)]">
+            <i data-lucide="x-circle" class="w-8 h-8"></i>
+        </button>
+        <div class="space-y-6">
+            <i data-lucide="help-circle" class="w-16 h-16 text-[var(--primary)] mx-auto"></i>
+            <h3 class="text-2xl font-bold" data-i18n="pop_title">Sualınız var?</h3>
+            <p class="text-lg" data-i18n="pop_desc">Buyurun, konsultasiyaya yazılın!</p>
+            <a href="https://wa.me/994703140804" target="_blank" class="btn-animate bg-[#25D366] text-white w-full py-3 rounded-xl font-bold flex items-center justify-center gap-2">
+                <i data-lucide="message-square"></i> <span data-i18n="btn_whatsapp">WhatsApp</span>
+            </a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
